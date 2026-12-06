@@ -1,0 +1,22 @@
+{% if site.preview %}<div class="p3-banner">회사 복사본 미리보기(시험용) · 상담 신청은 <a href="https://adsparkux.com/">adsparkux.com</a>에서 해 주세요</div>{% endif %}
+<header class="site-header is-scrolled" aria-label="상단 메뉴">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="에드스파크 홈">
+      <span class="brand-mark"><img src="/assets/brand-mark.svg" alt="에드스파크 로고" /></span>
+      <span class="brand-text"><strong>에드스파크</strong></span>
+    </a>
+    <nav class="desktop-nav" aria-label="주요 메뉴">
+      <a href="/index.html#reviews">승인사례</a>
+      <a href="/index.html#why">차별성</a>
+      <a href="/youth.html">청년혜택</a>
+      <a href="/booklet/">소책자</a>
+      <a href="/column/"{% if include.current == "column" %} aria-current="page"{% endif %}>칼럼</a>
+      <a href="/index.html#diagnosis">검토기준</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/index.html#inquiry-form">상담신청</a>
+    </nav>
+  </div>
+  <nav class="p3-mnav" aria-label="모바일 메뉴">
+    <a href="/">홈</a><a href="/column/"{% if include.current == "column" %} aria-current="page"{% endif %}>칼럼</a><a href="/booklet/">소책자</a><a href="/partnership/">제휴 문의</a><a href="/index.html#inquiry-form">상담신청</a>
+  </nav>
+</header>

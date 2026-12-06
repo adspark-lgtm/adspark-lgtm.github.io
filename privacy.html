@@ -65,7 +65,8 @@
           <a href="./index.html#reviews">승인사례</a>
           <a href="./index.html#why">차별성</a>
           <a href="./youth.html">청년혜택</a>
-          <a href="./index.html#resources">자료실</a>
+          <a href="/booklet/">소책자</a>
+          <a href="/column/">칼럼</a>
           <a href="./index.html#diagnosis">검토기준</a>
           <a href="./faq.html">FAQ</a>
           <a href="./index.html#inquiry-form">상담신청</a>
@@ -104,14 +105,26 @@
               접수 일시, 보신 영상 번호, 광고 유입 정보(utm 값, 광고 클릭 식별값 gclid·gbraid·wbraid), 광고성 정보 수신 동의 여부,
               접속 브라우저 정보, 스팸 방지를 위한 익명화된 접속 식별값이 수집됩니다.
             </p>
-          </details>
-          <details open>
-            <summary>수집 및 이용 목적</summary>
+              <!-- 2026-12-06 회사 복사본: 제휴 문의·소책자 신청 추가(Edge Function site-intake · 표 site_partnership_inquiries, site_booklet_requests) -->
+              <p id="partnership-inquiry">
+                <strong>제휴 문의(/partnership/) 시:</strong> 회사·단체명, 담당자 성함, 휴대폰 번호, 제휴 유형, 제안 내용(필수),
+                이메일·직함·홈페이지·자료 링크(선택), 광고성 정보 수신 동의 여부, 광고 유입 정보(utm 값),
+                접속 브라우저 정보, 스팸 방지를 위한 익명화된 접속 식별값이 수집됩니다.
+              </p>
+              <p id="booklet-request">
+                <strong>소책자 전체본 신청(/booklet/) 시:</strong> 휴대폰 번호(필수), 신청 자료·일시, 광고성 정보 수신 동의 여부와 받을 방법,
+                이메일(이메일 수신에 동의한 경우), 광고 유입 정보(utm 값), 접속 브라우저 정보,
+                스팸 방지를 위한 익명화된 접속 식별값이 수집됩니다.
+              </p>
+            </details>
+            <details open>
+              <summary>수집 및 이용 목적</summary>
             <p>
               정책자금 가능성 사전 검토, 상담 일정 안내, 문의 응대, 상담 이력 관리,
               무료 자료 제공 및 다운로드 안내, 반복 제출 제한 및 스팸 방지 목적으로만 이용합니다.
               마케팅 정보 수신에 동의하신 경우에 한해 자료·혜택·정책자금 정보 안내에 이용합니다.
               쇼츠 자료실 상담 신청은 무료 첫 전화상담 회신, 중복 신청 확인, 광고·영상별 문의 수 확인에 이용합니다.
+                제휴 문의는 제휴 제안 검토와 회신에, 소책자 신청은 신청하신 전체본 링크 문자 발송에 이용합니다.
             </p>
           </details>
           <details open>
@@ -132,8 +145,13 @@
               보관 의무가 있거나 분쟁 대응이 필요한 경우 해당 기간 동안 보관할 수 있습니다.
             </p>
             <p>
-              쇼츠 자료실 무료 전화상담 신청 정보는 신청일부터 2년 동안 보관한 뒤 자동으로 삭제합니다.
-              그 전에 삭제를 요청하시면 바로 삭제합니다.
+                쇼츠 자료실 무료 전화상담 신청 정보는 신청일부터 2년 동안 보관한 뒤 자동으로 삭제합니다.
+                그 전에 삭제를 요청하시면 바로 삭제합니다.
+              </p>
+              <p>
+                제휴 문의는 검토가 끝난 날부터 1년 뒤 파기합니다(협약을 맺으면 협약 관리 기간 동안 보관).
+                소책자 신청 정보는 발송을 마친 뒤 바로 파기하며, 늦어도 2027년 3월 31일에 파기합니다.
+                광고성 정보 수신에 동의하신 경우 그 동의 기록은 철회하실 때까지 보관합니다.
             </p>
           </details>
           <!-- 09-21 개정: 값은 실측 — 운영 환경변수에 SUPABASE_URL(ref qtykj…, AWS ap-southeast-1=싱가포르)·RESEND_API_KEY 는 있고
@@ -148,7 +166,10 @@
             <p>
               <strong>Supabase, Inc.</strong> — 상담·자료 신청 내용 저장 · 싱가포르(AWS) · 신청 시 정보통신망으로 전송<br />
               <strong>Resend, Inc.</strong> — 접수 알림 및 자료 안내 메일 발송 · 미국 · 신청 시 정보통신망으로 전송<br />
-              <strong>Vercel Inc.</strong> — 웹사이트 호스팅 · 미국 · 사이트 이용 시 정보통신망으로 전송
+              <strong>Vercel Inc.</strong> — 웹사이트 호스팅 · 미국 · 사이트 이용 시 정보통신망으로 전송<br />
+                <strong>Supabase, Inc.</strong> — 제휴 문의·소책자 신청 내용 저장 · 일본(도쿄, AWS) · 신청 시 정보통신망으로 전송<br />
+                <strong>Telegram FZ-LLC</strong> — 제휴 문의·소책자 신청 접수 알림을 담당자 메신저로 전달 · 아랍에미리트 등 · 접수 시 정보통신망으로 전송<br />
+                <strong>GitHub, Inc.</strong> — 웹사이트(미리보기) 호스팅 · 미국 · 사이트 이용 시 정보통신망으로 전송
             </p>
             <p>
               이전되는 정보는 신청 시 입력하신 항목과 접속 기록이며, 보유 기간은 위 «보관 기간»과 같습니다.
@@ -200,7 +221,7 @@
               문의하실 수 있습니다.
             </p>
           </details>
-          <p class="privacy-meta">최종 개정: 2026년 11월 23일 (쇼츠 자료실 상담 신청 항목 추가)</p>
+          <p class="privacy-meta">개정안: 2026년 12월 6일 (제휴 문의·소책자 신청 항목 추가, 공개 전 검토 중) · 현재 시행: 2026년 11월 23일</p>
         </div>
       </section>
     </main>
@@ -227,6 +248,7 @@
           <p><strong>상담시간</strong> 평일 10:00 - 18:00</p>
           <p><strong>대표전화</strong> <a href="tel:01059689319" data-track-call="footer">010-5968-9319</a></p>
           <p><strong>이메일</strong> adspark@pfunds.kr</p>
+          <p><strong>바로가기</strong> <a href="/column/">칼럼</a> · <a href="/booklet/">소책자</a> · <a href="/partnership/">제휴 문의</a></p>
           <p><strong>정책</strong> <a href="./privacy.html">개인정보 처리방침</a> · <a href="./terms.html">이용약관</a></p>
         </div>
       </div>

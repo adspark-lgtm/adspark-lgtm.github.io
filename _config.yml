@@ -1,0 +1,30 @@
+# 에드스파크 회사 복사본 미리보기 (GitHub Pages)
+# 칼럼은 _posts 폴더에 Markdown 파일 하나를 더하면 /column/<파일 이름>/ 으로 자동 게시된다.
+title: 에드스파크 칼럼
+description: 지원사업·정책자금·AX, 원문 확인한 것만 씁니다
+url: "https://adspark-lgtm.github.io"
+canonical_base: "https://adsparkux.com"
+timezone: Asia/Seoul
+lang: ko
+# 미리보기 동안 검색 제외(noindex). 진짜 공개 때 false 로 바꾼다.
+preview: true
+# 미리보기에서는 발행 예정 글도 보이게 한다. 진짜 공개 때 false 로 바꾼다(그러면 날짜가 지난 글만 보임).
+future: true
+permalink: /column/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+feed:
+  path: column/feed.xml
+exclude:
+  - README.md
+categories_order:
+  - 정부지원사업
+  - 정책자금 바로 알기
+  - AX 전환
+  - 인증·절세
+  - 에드스파크 소식
