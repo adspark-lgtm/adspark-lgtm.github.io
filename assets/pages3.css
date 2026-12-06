@@ -1,4 +1,5 @@
 /* 에드스파크 새 페이지 3종(칼럼·소책자·제휴 문의) 공통 스타일. styles.css 위에 얹어 쓴다. 2026-12-06 */
+.p3-page [hidden] { display: none !important; }
 .p3-page { background: var(--bg, #f7fbff); color: var(--ink, #142033); }
 .p3-banner { background: #b3362a; color: #fff; font: 600 14px/1.5 Pretendard, sans-serif; text-align: center; padding: 8px 12px; }
 .p3-banner a { color: #fff; text-decoration: underline; }

@@ -64,6 +64,7 @@
     var done = wrap ? wrap.querySelector(".p3-done") : null;
     if (!done) return;
     done.querySelectorAll("[data-receipt]").forEach(function (e) { e.textContent = receipt; });
+    setMsg(form, "", "");
     form.hidden = true;
     done.hidden = false;
     done.scrollIntoView({ behavior: "smooth", block: "center" });
